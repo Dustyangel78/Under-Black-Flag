@@ -1,166 +1,76 @@
 	
-	{
-	"ServerName":"Blackbeards Place",
-	"ButtonTxt1":"Willkommen",
-	"ButtonTxt2":"Server Regeln",
-	"ButtonTxt3":"Schiffs Werften",
-	"ButtonTxt4":"Server Rules",
-	"ButtonTxt5":"",
-	"LinkButtonTxt1":"Ressourcen Map",
-	"LinkButtonTxt2":"Discord",
-	"LinkButtonTxt3":"Webseite",
-	"LinkButtonTxt4":"TebexStore",
-	"LinkButtonTxt5":"Modliste",
-	"LinkButton1":"https://blackbeardsmap.duckdns.org/",
-	"LinkButton2":"https://discord.gg/2D7ucun9V",
-	"Link1Button3":"https://blackbeardsplace.duckdns.org/",
-	"Link2Button3":"",
-	"Link3Button3":"",
-	"Link4Button3":"",
-	"Link1Button4":"https://blackbeards-place.tebex.io/",
-	"Link2Button4":"",
-	"Link3Button4":"",
-	"Link4Button4":"",
-	"Link1Button5":"https://steamcommunity.com/sharedfiles/filedetails/?id=3348270281",
-	"Link2Button5":"",
-	"Link3Button5":"",
-	"Link4Button5":"",
-	"Tab1Panelcount":1,
-	"Tab2Panelcount":1,
-	"Tab3Panelcount":1,
-	"Tab4Panelcount":1,
-	"Tab5Panelcount":1,
-	"BackgroundTab1":13,
-	"BackgroundTab2":13,
-	"BackgroundTab3":13,
-	"BackgroundTab4":13,
-	"BackgroundTab5":13,
-	"Background3Color":"",
-	"FontColorButtons":"255,165,0",
-	"FontColorServerName":"238,59,59",
-	"FontColorTabTitles":"188,238,104",
-	"FontColorTabText":"126,192,238",
-	"UseSteamBrowserLink1":false,
-	"UseSteamBrowserLink2":false,
-	"Tab1Title1":"Server Einstellung",
-	"Tab1Title2":"",
-	"Tab1Title3":"",
-	"Tab2Title1":"",
-	"Tab2Title2":"",
-	"Tab2Title3":"",
-	"Tab3Title1":"",
-	"Tab3Title2":"",
-	"Tab3Title3":"",
-	"Tab4Title1":"",
-	"Tab4Title2":"",
-	"Tab4Title3":"",
-	"Tab5Title1":"",
-	"Tab5Title2":"",
-	"Tab5Title3":"",
-	"Tab1Text1":"Willkommen auf Blackbeards Island
-Das sind die Server Einstellungen :
-Server PVE
-Reduzierter Vitamin verbrauch
-Reduzierter Essen/wasser Verbrauch
-Treasure Gold x2.5 
-Harvesting X2.5
-XP X3.0
-Taming X5
-baby mature speed x20
-MatingIntervalMultiplier x0.12
-EggHatchSpeedMultiplier x10
-BabyMatureSpeedMultiplier x25
-BabyImprintAmountMultiplier x4
-Center Maw
-Ice Cave
-
-WORKING MAPs, 
-Working Warehouses
-
-PC ONLY SERVER.",
-	"Tab1Text2":"",
-	"Tab1Text3":"",
-	"Tab2Text1":"Belaestigung von Mitspielern ist verboten. Hierunter fallen u.a. Beleidigungen, sexistische, radikale sowie nationalsozialistische Aeusserungen.
-
-Ebenso duerfen Charakter, Tier, Insel und Schiffsnamen keine Beleidigungen, sexistische, radikale sowie nationalsozialistische Aeußerungen beinhalten.
-
-Chatsprache: Deutsch
-
-Ausnutzen von Grauzonen: Beim Ausnutzen von Grauzonen, welche nicht oder nur indirekt im Regelwerk stehen, behaelt sich das Admin-Team vor, separat zu beurteilen.
-
-Bitte achtet auf eine Jugendfreie und Gewaltfreie Bemalung eurer Flaggen und Segel. Ebenso sind Beleidigungen, sexistische, radikale sowie nationalsozialistische Bemalungen verboten!
-
-Es ist verboten Items, Schiffe oder Tiere für Echtgeld zu kaufen oder zu verkaufen. Dies fuehrt direkt zum Bann!
-
-Das plazieren von Sprungpunkten auf den Inseln ist untersagt.
-Damit sind vorallem Kombinationen aus einem Fundament und einem Bett gemeint !
-
-Das Trollen anderer Spieler ist untersagt, das Team haelt sich vor beim Verstoß, Schritte dagegen einzuleiten.
-
-Das Bauen auf dem Freeport ist erlaubt mit ein paar Beachtungen:
-A . Hütten maximal 2X2 Grundfläche maximal 3 Stockwerke
-B .Schiffswerften sind zum Bau zugelassen,nach beendigung des Baus müssen werften aufgenommen/abgerissen weden,Das gild auch fuer alle anderen Bauten bis auf die 2x2 Huetten
-
-Es ist nicht gestattet Tiere und Schiffe zu verschenken.
-
-Ebenso ist es untersagt entclaimte Tiere und Schiffe auf dem Server stehen zu lassen damit sie jemand anders finden und uebernehmen kann.
-Tiere und Schiffe müssen zu einem angemessenen Preis angeboten werden. Dieser beträgt nicht z.B. nur ein Holz
-
-Es ist nicht gestattet Zuchtlinien zu verkaufen oder weiterzugeben.
-Es sind pro Kompanie 1x Tame House und 1x Tame Hatchery erlaubt!
-
-Die Anweisungen der Admins sind unbedingt zu beachten.
-
-Bei Regelverstößen behalten wir uns vor, dementsprechend zu handeln und gegebenenfalls neue Regeln hinzuzufügen. Zudem kann eine Verwarnung oder ein Bann erfolgen.
-
-Alle Arten von Strukturen außerhalb der Basis ( wie z.B. Lagerfeuer, Schraenke, Fundamente, Fallen) muessen nach Gebrauch wieder entfernt werden. Weiterhin duerfen keine Spawns zugebaut oder blockiert werden. 
-
-maximale Claims pro Company/ Singleplayer:
-Es darf maximal eine Inseln geclaimt werden.",
-	"Tab2Text2":"",
-	"Tab2Text3":"",
-	"Tab3Text1":"Custom Shipyads 
-Für Schiffe sind Custom Shipyards gedacht. Da koennt Ihr alle Vanilla und AS Schiffe Bauen.
-Max level Schiffe 100 
-Mystic Shipyards max Level 110
-Wertigkeit im Trockendock aufwerten und zerlegen der Schiffe.
-Inkusive Abwrack Tokens um die Erfahrungs Punkte auf andere Schiffe Zu uebertragen.",
-	"Tab3Text2":"",
-	"Tab3Text3":"",
-	"Tab4Text1":"Harassment of other players is prohibited. This includes, but is not limited to, insults and sexist, radical, or National Socialist remarks.
-
-Likewise, names given to characters, animals, islands, or ships must not contain insults or sexist, radical, or National Socialist remarks.
-
-Chat language: German.
-
-Exploiting gray areas: The admin team reserves the right to make individual judgments regarding the exploitation of gray areas not explicitly covered—or only indirectly covered—by the rules.
-
-Please ensure that the designs on your flags and sails are suitable for all ages and free of violence. Designs featuring insults or sexist, radical, or National Socialist content are also prohibited!
-
-Buying or selling items, ships, or animals for real money is prohibited. This will result in an immediate ban!
-
-Placing spawn points (e.g., bed/foundation combos) on islands is prohibited.
-This specifically refers to combinations of a foundation and a bed!
-Trolling other players is prohibited; the team reserves the right to take action against such behavior.
-Building in the Freeport area is permitted, subject to the following conditions:
-A. Huts are limited to a maximum footprint of 2x2 and a maximum height of 3 stories.
-B. Shipyards are permitted for construction purposes but must be dismantled/removed once construction is complete; this applies to all other structures as well, with the exception of the 2x2 huts.
-Giving away animals or ships for free is not permitted.
-One Tame House and one Tame Hatchery are allowed per company!
-It is also prohibited to leave unclaimed animals or ships on the server for others to find and take over.
-Animals and ships must be offered at a reasonable price; a price of just "one wood," for example, is not acceptable.
-Selling or passing on breeding lines is not permitted.
-Instructions given by admins must be followed at all times.
-
-In the event of rule violations, we reserve the right to take appropriate action and, if necessary, introduce new rules. Additionally, a warning or a ban may be issued.
-All types of structures outside the base (such as campfires, cupboards, foundations, or traps) must be removed after use. Furthermore, spawn points must not be built over or blocked.
-Maximum claims per company/single-player:
-A maximum of one island may be claimed.",
-	"Tab4Text2":"",
-	"Tab4Text3":"",
-	"Tab5Text1":"",
-	"Tab5Text2":"",
-	"Tab5Text3":""
+{
+  "ServerName": "Under Black Flag",
+  "ButtonTxt1": "Deutsch",
+  "ButtonTxt2": "English",
+  "ButtonTxt3": "Regeln DE",
+  "ButtonTxt4": "Rules EN",
+  "ButtonTxt5": "Shipyards",
+  "LinkButtonTxt1": "Resource Map",
+  "LinkButtonTxt2": "Discord",
+  "LinkButtonTxt3": "Website",
+  "LinkButtonTxt4": "Tebex Store",
+  "LinkButtonTxt5": "Mod List",
+  "LinkButton1": "https://blackbeardsmap.duckdns.org/",
+  "LinkButton2": "https://discord.gg/2D7ucun9V",
+  "Link1Button3": "https://blackbeardsplace.duckdns.org/",
+  "Link2Button3": "",
+  "Link3Button3": "",
+  "Link4Button3": "",
+  "Link1Button4": "https://blackbeards-place.tebex.io/",
+  "Link2Button4": "",
+  "Link3Button4": "",
+  "Link4Button4": "",
+  "Link1Button5": "https://steamcommunity.com/sharedfiles/filedetails/?id=3348270281",
+  "Link2Button5": "",
+  "Link3Button5": "",
+  "Link4Button5": "",
+  "Tab1Panelcount": 1,
+  "BackgroundTab1": 13,
+  "Tab2Panelcount": 1,
+  "BackgroundTab2": 13,
+  "Tab3Panelcount": 1,
+  "BackgroundTab3": 13,
+  "Tab4Panelcount": 1,
+  "BackgroundTab4": 13,
+  "Tab5Panelcount": 1,
+  "BackgroundTab5": 13,
+  "Background3Color": "",
+  "FontColorButtons": "255,165,0",
+  "FontColorServerName": "238,59,59",
+  "FontColorTabTitles": "188,238,104",
+  "FontColorTabText": "126,192,238",
+  "UseSteamBrowserLink1": false,
+  "UseSteamBrowserLink2": false,
+  "Tab1Title1": "Server-Einstellungen",
+  "Tab1Text1": "Willkommen auf Under Black Flag – Blackbeards Place!\n\n25 Grids | PvE | Nur PC\n\nSERVER-EINSTELLUNGEN\nReduzierter Vitamin-, Nahrungs- und Wasserverbrauch\nSchatzgold x2.5 | Ressourcen x2.5 | XP x3 | Zähmen x5\nPaarungsintervall x0.12 | Brüten x10 | Imprint-Menge x4\nCenter Maw und Ice Cave\nFunktionierende Karten und Warenhäuser\n\nELITE NPC-PIRATENSCHIFFE\nSchaden / Resistance: Galeone 4/5, Brig 3/4, Schoner 3/3.\nReparaturintervall 15 s, Austauschintervall 120 s.\nReparaturschwelle 50; Galeone: 6 Planken pro Reparatur.\nKonfigurierte Lebensdauer: 2 Stunden.\nNormale NPC-Piratenschiffe bleiben unverändert.\n\nViel Spaß und immer eine Handbreit Wasser unterm Kiel!",
+  "Tab1Title2": "",
+  "Tab1Text2": "",
+  "Tab1Title3": "",
+  "Tab1Text3": "",
+  "Tab2Title1": "Server Settings",
+  "Tab2Text1": "Welcome to Under Black Flag – Blackbeards Place!\n\n25 grids | PvE | PC only\n\nSERVER SETTINGS\nReduced vitamin, food and water consumption\nTreasure gold x2.5 | Harvesting x2.5 | XP x3 | Taming x5\nMating interval x0.12 | Egg hatching x10 | Imprint amount x4\nCenter Maw and Ice Cave\nWorking maps and warehouses\n\nELITE NPC PIRATE SHIPS\nDamage / Resistance: Galleon 4/5, Brig 3/4, Schooner 3/3.\nRepair cooldown 15 s, replacement cooldown 120 s.\nRepair threshold 50; Galleon: 6 planks per repair.\nConfigured lifetime: 2 hours.\nRegular NPC pirate ships remain unchanged.\n\nFair winds and following seas!",
+  "Tab2Title2": "",
+  "Tab2Text2": "",
+  "Tab2Title3": "",
+  "Tab2Text3": "",
+  "Tab3Title1": "Serverregeln",
+  "Tab3Text1": "1. Respekt: Belästigung, Beleidigungen, sexistische, radikale und nationalsozialistische Äußerungen sind verboten. Dies gilt auch für Charakter-, Tier-, Insel- und Schiffsnamen. Flaggen und Segel müssen jugendfrei und gewaltfrei sein; entsprechende beleidigende, sexistische, radikale oder nationalsozialistische Motive sind verboten.\n\n2. Chatsprache: Deutsch und Englisch.\n\n3. Fairplay: Trolling ist verboten. Das Admin-Team beurteilt das Ausnutzen von Grauzonen im Einzelfall und kann bei Verstößen Maßnahmen ergreifen.\n\n4. Handel: Privater Echtgeldhandel mit Items, Schiffen oder Tieren ist verboten und führt zum sofortigen Bann. Der offizielle Tebex-Shop ist davon ausgenommen. Tiere und Schiffe dürfen weder verschenkt noch entclaimt zur Übernahme zurückgelassen werden. Sie müssen zu einem angemessenen Preis angeboten werden (nicht z. B. für ein Holz). Zuchtlinien dürfen nicht verkauft oder weitergegeben werden.\n\n5. Bauen: Sprungpunkte auf Inseln, insbesondere Kombinationen aus Fundament und Bett, sind verboten. Im Freeport sind Hütten bis 2x2 Fundamente und 3 Stockwerke erlaubt. Schiffswerften dürfen zum Bau genutzt werden, müssen danach aber entfernt werden. Das gilt auch für alle anderen Bauten außer den erlaubten Hütten. Strukturen außerhalb der Basis (z. B. Lagerfeuer, Schränke, Fundamente und Fallen) sind nach Gebrauch zu entfernen. Spawns dürfen nicht zugebaut oder blockiert werden.\n\n6. Limits: Pro Kompanie sind ein Tame House und eine Tame Hatchery erlaubt. Pro Kompanie oder Einzelspieler darf maximal eine Insel geclaimt werden.\n\n7. Administration: Anweisungen der Admins sind zu befolgen. Bei Regelverstößen können Verwarnungen oder Banns erfolgen. Das Admin-Team behält sich vor, Regeln zu ergänzen.",
+  "Tab3Title2": "",
+  "Tab3Text2": "",
+  "Tab3Title3": "",
+  "Tab3Text3": "",
+  "Tab4Title1": "Server Rules",
+  "Tab4Text1": "1. Respect: Harassment, insults, sexist, radical and National Socialist remarks are prohibited. This also applies to character, animal, island and ship names. Flags and sails must be suitable for all ages and free of violence; insulting, sexist, radical or National Socialist designs are prohibited.\n\n2. Chat languages: German and English.\n\n3. Fair play: Trolling is prohibited. The admin team assesses exploitation of gray areas individually and may take action against violations.\n\n4. Trading: Private real-money trading of items, ships or animals is prohibited and results in an immediate ban. The official Tebex store is exempt. Animals and ships must not be given away or left unclaimed for others to take over. They must be offered at a reasonable price (not, for example, one wood). Breeding lines must not be sold or passed on.\n\n5. Building: Travel spawn points on islands, particularly foundation and bed combinations, are prohibited. Freeport huts are limited to a 2x2 footprint and 3 stories. Shipyards may be used for construction but must be removed afterwards. This also applies to all other structures except permitted huts. Structures outside your base (e.g. campfires, cupboards, foundations and traps) must be removed after use. Spawn points must not be built over or blocked.\n\n6. Limits: One Tame House and one Tame Hatchery are permitted per company. A maximum of one island may be claimed per company or solo player.\n\n7. Administration: Admin instructions must be followed. Rule violations may result in warnings or bans. The admin team reserves the right to add rules.",
+  "Tab4Title2": "",
+  "Tab4Text2": "",
+  "Tab4Title3": "",
+  "Tab4Text3": "",
+  "Tab5Title1": "Custom Shipyards",
+  "Tab5Text1": "DEUTSCH\nCustom Shipyards ermöglichen den Bau aller Vanilla- und AS-Schiffe.\nMaximales Schiffslevel: 100.\nMystic Shipyards: maximales Schiffslevel 110.\nIm Trockendock können Schiffe aufgewertet und zerlegt werden.\nAbwrack-Tokens ermöglichen die Übertragung von Erfahrungspunkten auf andere Schiffe.\n\nENGLISH\nCustom Shipyards allow you to build all vanilla and AS ships.\nMaximum ship level: 100.\nMystic Shipyards: maximum ship level 110.\nShips can be upgraded and dismantled in the dry dock.\nScrapping tokens allow experience points to be transferred to other ships.",
+  "Tab5Title2": "",
+  "Tab5Text2": "",
+  "Tab5Title3": "",
+  "Tab5Text3": ""
 }
-
 
